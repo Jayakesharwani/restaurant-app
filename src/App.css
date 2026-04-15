@@ -1,0 +1,93 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.app {
+  font-family: Roboto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+}
+
+.cart {
+  display: flex;
+  align-items: center;
+}
+
+.cart-icon {
+  position: relative;
+  margin-left: 10px;
+}
+
+.cart-count {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background: red;
+  color: white;
+  border-radius: 50%;
+  padding: 3px 6px;
+}
+
+.tabs {
+  display: flex;
+  overflow-x: auto;
+  border-bottom: 1px solid #ddd;
+}
+
+.tab {
+  padding: 10px;
+  border: none;
+  background: transparent;
+}
+
+.active-tab {
+  padding: 10px;
+  border-bottom: 2px solid red;
+  color: red;
+}
+
+.dish-card {
+  border-bottom: 1px solid #eee;
+  padding: 15px;
+}
+
+.counter {
+  display: flex;
+  align-items: center;
+  background: green;
+  color: white;
+  width: fit-content;
+  border-radius: 5px;
+}
+
+.counter button {
+  background: transparent;
+  border: none;
+  color: white;
+  padding: 6px 10px;
+}
+
+.counter p {
+  margin: 0 10px;
+}
+
+.not-available {
+  color: red;
+}
+
+.custom-text {
+  color: blue;
+}
+
